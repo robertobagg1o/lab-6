@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="client.css">
+</head>
+<body>
+    <div id="container">
+        <form action="comment" method="post">
+            <div class="input-group">
+                <div><label for="nome">nome</label></div>
+                <div><input type="text" id="nome" name="nome"></div>
+            </div>
+
+            <div class="input-group">
+            <div><label for="address">Address</label></div>
+            <div><input type="text" id="address" name="address"></div>
+            </div>
+
+            <div class="input-group">
+            <div><label for="Regione">regione</label></div>
+            <select name="regione" id="regione">
+                <option value="" selected>[ Select One ]</option>
+                <option value="sicilia">Sicilia</option>
+                <option value="calabria">Calabria</option>
+                <option value="campania">Campania</option>
+            </select>
+            </div>
+
+            <div class="input-group">
+                <div><label for="codice-postale">codice-postale</label></div>
+                <div><input type="text" id="codice-postale" name="codice-postale"></div>
+            </div>
+
+            <div class="input-group">
+                <div><label for="Commento">Commento</label></div>
+                <div>
+                <textarea name="commento" id="commento" cols="30" rows="10"></textarea>
+                </div>
+            </div>
+
+            <input type="reset" value="Reset">
+            <input type="submit" value="Send">
+        </form>
+    </div>
+</body>
+</html>
